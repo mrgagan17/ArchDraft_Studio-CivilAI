@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: archdraft-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: CIVILAI_DB_PATH
+        value: /tmp/civilai.db

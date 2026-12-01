@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f5f4f0;
+    color: #18181b;
+  }
+}
+
+.cad-grid-bg {
+  background-color: #1e2229;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.svg-preview-container svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
