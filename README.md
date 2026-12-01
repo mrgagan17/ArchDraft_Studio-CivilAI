@@ -104,13 +104,3 @@ pytest backend/tests/test_civilai.py -v
 ```
 
 ---
-
-## Deployment (Vercel + Render):
-
-1. **Deploy Backend on Render:**
-   - Connect this repository on [Render](https://render.com) as a Blueprint/Docker Web Service (uses `render.yaml` & `Dockerfile`).
-   - Copy the live backend URL (e.g., `https://archdraft-backend.onrender.com`).
-2. **Deploy Frontend on Vercel:**
-   - Import the repository on [Vercel](https://vercel.com) with **Root Directory** set to `frontend`.
-   - Add environment variable `VITE_API_BASE` = your Render backend URL (no trailing slash).
-   - Deploy (`frontend/vercel.json` handles SPA route rewrites).
