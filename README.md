@@ -6,7 +6,7 @@ Given a plot's **Total Sq. Ft.**, **BHK**, **Plot Road Facing**, **Architect / S
 
 ---
 
-## Key Features
+## Key Features:
 
 ### 1. Mathematical & Civil Engineering Accuracy
 - **Exact Footprint & Wall Accounting:** Computes realistic residential plot ratios (`1:1.25`–`1:1.65`) within `±1%` of target Sq. Ft., or accepts custom `Width × Length` dimensions.
@@ -37,7 +37,7 @@ Given a plot's **Total Sq. Ft.**, **BHK**, **Plot Road Facing**, **Architect / S
 
 ---
 
-## Tech Stack
+## Tech Stack:
 
 - **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Lucide Icons
 - **Backend:** Python 3.11+, FastAPI, Uvicorn, Pydantic v2, Shapely, SQLite
@@ -45,7 +45,7 @@ Given a plot's **Total Sq. Ft.**, **BHK**, **Plot Road Facing**, **Architect / S
 
 ---
 
-## Project Structure
+## Project Structure:
 
 ```text
 ├── backend/
@@ -81,7 +81,7 @@ Given a plot's **Total Sq. Ft.**, **BHK**, **Plot Road Facing**, **Architect / S
 
 ---
 
-## Local Development
+## Local Development:
 
 ### 1. Backend Setup
 ```bash
@@ -105,7 +105,7 @@ pytest backend/tests/test_civilai.py -v
 
 ---
 
-## Deployment (Vercel + Render)
+## Deployment (Vercel + Render):
 
 1. **Deploy Backend on Render:**
    - Connect this repository on [Render](https://render.com) as a Blueprint/Docker Web Service (uses `render.yaml` & `Dockerfile`).
